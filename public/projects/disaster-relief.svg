@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#171C19" />
+  <rect x="48" y="48" width="1104" height="654" rx="20" stroke="#F4F0E8" stroke-opacity="0.14" stroke-width="2" />
+  <rect x="96" y="108" width="460" height="534" rx="14" fill="#222824" stroke="#F4F0E8" stroke-opacity="0.12" />
+  <circle cx="326" cy="345" r="138" stroke="#E65B32" stroke-width="2" stroke-dasharray="8 8" />
+  <circle cx="326" cy="345" r="76" fill="#E65B32" fill-opacity="0.16" stroke="#E65B32" stroke-width="2" />
+  <circle cx="326" cy="345" r="12" fill="#E65B32" />
+  <circle cx="242" cy="272" r="8" fill="#F4F0E8" />
+  <circle cx="404" cy="408" r="8" fill="#F4F0E8" />
+  <rect x="608" y="108" width="496" height="164" rx="14" fill="#F4F0E8" />
+  <text x="644" y="168" font-family="Inter, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#E65B32">PROJECT 01 — CANDIDATE</text>
+  <text x="644" y="218" font-family="Space Grotesk, sans-serif" font-size="34" font-weight="700" fill="#171C19">Disaster Relief System</text>
+  <rect x="608" y="302" width="236" height="160" rx="14" fill="#222824" stroke="#F4F0E8" stroke-opacity="0.12" />
+  <rect x="868" y="302" width="236" height="160" rx="14" fill="#222824" stroke="#F4F0E8" stroke-opacity="0.12" />
+  <rect x="608" y="492" width="496" height="150" rx="14" fill="#D9D5CA" />
+  <text x="644" y="556" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#171C19">Replace with screenshot: public/projects/disaster-relief.webp</text>
+  <text x="644" y="586" font-family="Inter, sans-serif" font-size="14" fill="#171C19" fill-opacity="0.7">16:10 landscape ratio recommended (e.g. 1200x750)</text>
+</svg>
+

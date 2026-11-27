@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#D9D5CA" />
+  <rect x="48" y="48" width="1104" height="654" rx="20" fill="#FFFFFF" stroke="#171C19" stroke-opacity="0.14" stroke-width="2" />
+  <rect x="96" y="108" width="440" height="534" rx="16" fill="#171C19" />
+  <rect x="196" y="220" width="240" height="280" rx="16" stroke="#E65B32" stroke-width="3" stroke-dasharray="12 8" />
+  <circle cx="316" cy="336" r="56" stroke="#F4F0E8" stroke-width="2.5" />
+  <path d="M236 456C252 414 282 396 316 396C350 396 380 414 396 456" stroke="#F4F0E8" stroke-width="2.5" stroke-linecap="round" />
+  <text x="588" y="168" font-family="Inter, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#E65B32">PROJECT 03 — CANDIDATE</text>
+  <text x="588" y="222" font-family="Space Grotesk, sans-serif" font-size="34" font-weight="700" fill="#171C19">AI Attendance Recognition</text>
+  <rect x="588" y="274" width="516" height="156" rx="14" fill="#F4F0E8" stroke="#171C19" stroke-opacity="0.1" />
+  <rect x="588" y="460" width="516" height="182" rx="14" fill="#F4F0E8" stroke="#171C19" stroke-opacity="0.1" />
+  <text x="624" y="544" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#171C19">Replace with screenshot: public/projects/ai-attendance.webp</text>
+  <text x="624" y="574" font-family="Inter, sans-serif" font-size="14" fill="#171C19" fill-opacity="0.7">16:10 landscape ratio recommended</text>
+</svg>
+
